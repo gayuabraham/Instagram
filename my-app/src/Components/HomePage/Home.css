@@ -1,0 +1,261 @@
+
+.home {
+  display: flex;
+  background: #fafafa;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  height: 100vh;
+  padding: 20px;
+  border-right: 1px solid #dbdbdb;
+  position: sticky;
+  top: 0;
+  background: #fff;
+}
+
+.logo {
+  font-family: cursive;
+  font-size: 24px;
+  margin-bottom: 30px;
+}
+
+.sidebar ul li {
+  list-style: none;
+  padding: 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  font-size: 18px;
+}
+
+.sidebar ul li:hover {
+  font-weight: 600;
+}
+
+.feed {
+  flex: 1;
+  padding: 20px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.stories {
+  display: flex;
+  gap: 15px;
+  background: white;
+  padding: 15px;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+.story {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 12px;
+}
+
+.story img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #e1306c;
+  padding: 2px;
+}
+
+.story p {
+  margin-top: 5px;
+}
+
+.post {
+  background: white;
+  margin-top: 20px;
+  border: 1px solid #dbdbdb;
+  border-radius: 8px;
+}
+
+.post-header {
+  display: flex;
+  align-items: center;
+  padding: 10px;
+  gap: 10px;
+}
+
+.post-header img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.post-header p {
+  font-weight: 600;
+}
+
+.post-img {
+  width: 100%;
+  max-height: 500px;
+  object-fit: cover;
+}
+
+
+.post-actions {
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.post-actions svg:last-child {
+  margin-left: auto;
+}
+
+.post-actions svg:hover {
+  opacity: 0.7;
+}
+
+.likes {
+  font-weight: bold;
+  margin: 5px 10px;
+}
+
+
+.caption {
+  padding: 5px 10px;
+  font-size: 14px;
+}
+
+
+.comments {
+  padding: 0 10px;
+  font-size: 14px;
+}
+
+.comments p {
+  margin-bottom: 4px;
+}
+
+
+.comment-input {
+  width: 100%;
+  border: none;
+  border-top: 1px solid #dbdbdb;
+  padding: 10px;
+  outline: none;
+}
+
+.suggestions {
+  width: 300px;
+  padding: 20px;
+}
+
+.suggest-user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.suggest-user img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.suggest-user span {
+  color: #0095f6;
+  margin-left: auto;
+  cursor: pointer;
+  font-weight: 600;
+}
+/* Story list */
+.stories {
+  display: flex;
+  gap: 15px;
+  padding: 10px;
+}
+
+.story img {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #ff0066;
+}
+
+/* Modal */
+.story-modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: black;
+  z-index: 1000;
+}
+
+/* Progress bar */
+.progress-bar {
+  position: absolute;
+  top: 10px;
+  left: 5%;
+  width: 90%;
+  height: 4px;
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.progress-bar div {
+  height: 100%;
+  background: white;
+  transition: width 0.05s linear;
+}
+
+/* Story content */
+.story-content {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.story-content img,
+.story-content video {
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/* Navigation */
+.nav {
+  position: absolute;
+  top: 0;
+  width: 50%;
+  height: 100%;
+}
+
+.nav.left {
+  left: 0;
+}
+
+.nav.right {
+  right: 0;
+}
+
+/* Close button */
+.close-btn {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  color: white;
+  font-size: 24px;
+  border: none;
+  cursor: pointer;
+}
